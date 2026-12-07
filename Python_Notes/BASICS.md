@@ -1,67 +1,334 @@
-TO check the version of python:python --version
-(in command prompt or terminal)
+# Python Basics
 
-To run python file in terminal: python file_name.py
+## 1. Python Setup and Execution
 
-file Saving Format: filename.py
+### Check Python Version
+To check the installed Python version, use the following command in the Command Prompt or Terminal:
 
->python_ Statements:
-1. A computer program is a list of "instructions" to be "exevcuted by a computer.
+```bash
+python --version
+```
 
-2. These programming instructions are called statements.
+### Run a Python File
+To execute a Python file in the terminal:
 
-#In python, a statement ends with line ends. we don't need to use a semicolon(;), like many other programming languages.
+```bash
+python file_name.py
+```
 
-3. The statements are executed one by one, in same order as they are written.
+### Python File Saving Format
+Python files are saved with the `.py` extension.
 
-> Python_Output / Print:
-1. Print Text:
- use print() function to display text or output values
-e.g.,: print("Hello, Python!")
+Example: `filename.py`
 
-#Each call prints text on a new line by default
+---
 
-2. Double Quotes:
-text in python must ne inside quotes. we can use either " double quotes or ' singlw quotes
-e.g.,:
+## 2. Python Statements
+
+1. A computer program is a list of instructions to be executed by a computer.
+2. These programming instructions are called **statements**.
+3. In Python, statements are generally written on separate lines. We don't need to use a semicolon (`;`) at the end of every statement, unlike many other programming languages.
+4. Statements are executed one by one, in the same order in which they are written.
+
+**Example:**
+
+```python
+x = 10
+y = 20
+print(x + y)
+```
+
+**Output:**
+```text
+30
+```
+
+---
+
+## 3. Python Output – print()
+
+The `print()` function is used to display text and output values.
+
+### 3.1 Print Text
+
+Use the `print()` function to display text.
+
+**Example:**
+```python
+print("Hello, Python!")
+```
+
+**Output:**
+```text
+Hello, Python!
+```
+
+**Note:** Each `print()` call displays its output on a new line by default.
+
+### 3.2 Single or Double Quotes
+
+Text in Python must be enclosed within quotation marks.
+
+We can use either:
+- Double quotes (`" "`)
+- Single quotes (`' '`)
+
+**Example:**
+```python
 print("Hello")
 print('Hi')
+```
 
-3. Print without a new line:
+**Output:**
+```text
+Hello
+Hi
+```
 
-if we want to print multiple words on the same line, we can use the end parameter:
-e.g.,: print("Hello", end="")
+### 3.3 Print Without a New Line
+
+If we want to print multiple words on the same line, we can use the `end` parameter.
+
+**Example:**
+```python
+print("Hello", end="")
 print("World")
-O/p: HelloWorld
+```
 
-4. print Numbers:
-.. we can use the print() function to display numbers.
-however, unlike test, we don't put numbers inside quotes.
-e.g.,: print(3)
+**Output:**
+```text
+HelloWorld
+```
 
-.. we  can also do math inside the print function.
-e.g.,: print(3+3)
+### 3.4 Print Numbers
 
-5. Mix text and numbers
-we can combine text and nubmers in one output by separating them with a comma(,)
-e.g.,: print("I am", 35, "years old.")
+We can use the `print()` function to display numbers.
 
-> Python Comments
-.. Comments can be used to explain python code
-.. Commants can be used to make the code more readable
-..Comments can be used to prevent execution when testing code.
+Unlike text, numbers do not need to be enclosed within quotation marks.
 
-<Create Comment>
-e.g.,: #This is Comment
+**Example:**
+```python
+print(3)
+```
 
-..comments can be palced at the end of line, and python will ignore the rest of the line.
-..It can also be used to prevent python from executing code
+**Output:**
+```text
+3
+```
 
-<MultiLine Comments>
-Since python will ignore string literals that ate not assigned to a variable, we can add a multiline string(triple quotes) in our code and place comment inside it.
-e.g.,: """
-This is 
+We can also perform mathematical operations inside the `print()` function.
+
+**Example:**
+```python
+print(3 + 3)
+```
+
+**Output:**
+```text
+6
+```
+
+### 3.5 Mix Text and Numbers
+
+We can combine text and numbers in a single output by separating them with a comma (`,`).
+
+**Example:**
+```python
+print("I am", 35, "years old.")
+```
+
+**Output:**
+```text
+I am 35 years old.
+```
+
+---
+
+## 4. Python Comments
+
+Comments are used to explain Python code.
+
+**Uses of comments:**
+- To explain the code.
+- To make the code more readable.
+- To prevent the execution of specific lines of code while testing.
+
+### 4.1 Single-Line Comments
+
+A single-line comment starts with the hash symbol (`#`).
+
+**Example:**
+```python
+# This is a comment
+print("Hello")
+```
+
+Comments can also be placed at the end of a line. Python ignores the comment portion.
+
+**Example:**
+```python
+print("Hello")  # Display Hello
+```
+
+We can also use comments to prevent Python from executing a particular statement.
+
+**Example:**
+```python
+# print("This statement will not execute")
+print("Hello")
+```
+
+### 4.2 Multi-Line Comments
+
+Python does not have a special syntax for multi-line comments.
+
+We can use the `#` symbol on multiple lines or use an unassigned multi-line string.
+
+Triple quotes can be used to create multi-line strings.
+
+**Example:**
+```python
+"""
+This is
 a multiline
-comment"""
+string.
+"""
+```
 
-As long as the string is not assigned to a variable, python will read the code, but then ignore it, and we have a multiline comment.
+**Note:** Triple-quoted text is technically a string literal, not a comment. For actual multi-line comments, using `#` on each line is recommended.
+
+---
+
+## 5. Python Variables
+
+Variables are containers used for storing data values.
+
+### 5.1 Creating Variables
+
+- Python does not have a separate command for declaring variables.
+- A variable is created when we first assign a value to it.
+- Variables do not need to be declared with any particular data type.
+- Python automatically identifies the data type based on the assigned value.
+
+**Example:**
+```python
+x = 5
+y = "Leela"
+
+print(x)
+print(y)
+```
+
+**Output:**
+```text
+5
+Leela
+```
+
+Variables can also change their data type after they have been created.
+
+**Example:**
+```python
+x = 4
+x = "Sally"
+
+print(x)
+```
+
+**Output:**
+```text
+Sally
+```
+
+### 5.2 Casting
+
+Casting is used to specify or convert the data type of a variable.
+
+Python provides the following functions:
+
+- `str()` – Converts a value into a string.
+- `int()` – Converts a value into an integer.
+- `float()` – Converts a value into a floating-point number.
+
+**Example:**
+```python
+x = str(3)
+y = int(3)
+z = float(3)
+
+print(x)
+print(y)
+print(z)
+```
+
+**Output:**
+```text
+3
+3
+3.0
+```
+
+### 5.3 Get the Type of a Variable
+
+We can find the data type of a variable using the `type()` function.
+
+**Example:**
+```python
+x = 5
+y = "Leela"
+
+print(type(x))
+print(type(y))
+```
+
+**Output:**
+```text
+<class 'int'>
+<class 'str'>
+```
+
+### 5.4 Single or Double Quotes
+
+String variables can be declared using either single or double quotation marks.
+
+**Example:**
+```python
+name1 = "Leela"
+name2 = 'Python'
+
+print(name1)
+print(name2)
+```
+
+**Output:**
+```text
+Leela
+Python
+```
+
+### 5.5 Case-Sensitive Variables
+
+Python variable names are case-sensitive.
+
+This means uppercase and lowercase letters are treated as different characters.
+
+For example:
+- `a` and `A` are different variables.
+- `name` and `Name` are different variables.
+
+**Example:**
+```python
+a = 10
+A = 20
+
+print(a)
+print(A)
+```
+
+**Output:**
+```text
+10
+20
+```
+
+**Remember:** Python treats `a` and `A` as two different variables.
